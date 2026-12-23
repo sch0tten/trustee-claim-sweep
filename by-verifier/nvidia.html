@@ -1,0 +1,3008 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Trustee evidence claims</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+  <link rel="stylesheet" href="../report.css" />
+</head>
+<body>
+<div class="bar"><a href="../index.html">Trustee evidence claims</a><span>December 23, 2026</span></div><div class="page"><main class="doc">
+<header hidden>
+<h1 class="title">Trustee evidence claims</h1>
+</header>
+<h1 id="nvidia"><code>nvidia</code></h1>
+<p><a href="../index.html">Trustee claims</a>, swept on December 23,
+2026. Empty cell = none found.</p>
+<table>
+<thead>
+<tr>
+<th>claim</th>
+<th>class</th>
+<th>type</th>
+<th>origin</th>
+<th>emitted at</th>
+<th>documented</th>
+<th>tested</th>
+<th>default policy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>nvidia.&lt;key&gt;</code> (NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.&lt;key&gt;</code> (NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.&lt;key&gt;</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.arch</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>request</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L133">mod.rs:133</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L225">tcb_claims.md:225</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/test_data/nvidia/hopperAttestationReport-claims.txt#L1">hopperAttestationReport-claims.txt:1</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.board_id</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L560">spdm_response.rs:560</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L228">tcb_claims.md:228</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/test_data/nvidia/hopperAttestationReport-claims.txt#L1">hopperAttestationReport-claims.txt:1</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.cert_authority_key_identifier</code>
+(Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L547">spdm_response.rs:547</a></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.cert_issuer_name</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L545">spdm_response.rs:545</a></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.chip_info</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L575">spdm_response.rs:575</a></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.chip_sku</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L561">spdm_response.rs:561</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L229">tcb_claims.md:229</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/test_data/nvidia/hopperAttestationReport-claims.txt#L1">hopperAttestationReport-claims.txt:1</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.chip_sku_mod</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L562">spdm_response.rs:562</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L230">tcb_claims.md:230</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/test_data/nvidia/hopperAttestationReport-claims.txt#L1">hopperAttestationReport-claims.txt:1</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.cpr_info</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L559">spdm_response.rs:559</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L231">tcb_claims.md:231</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/test_data/nvidia/hopperAttestationReport-claims.txt#L1">hopperAttestationReport-claims.txt:1</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.driver_version</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L549">spdm_response.rs:549</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L232">tcb_claims.md:232</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/test_data/nvidia/hopperAttestationReport-claims.txt#L1">hopperAttestationReport-claims.txt:1</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.feature_flag</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L576">spdm_response.rs:576</a></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.floorswept_ports</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L569">spdm_response.rs:569</a></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.fwid</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L566">spdm_response.rs:566</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L233">tcb_claims.md:233</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/test_data/nvidia/hopperAttestationReport-claims.txt#L1">hopperAttestationReport-claims.txt:1</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.gpu_info</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L550">spdm_response.rs:550</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L234">tcb_claims.md:234</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/test_data/nvidia/hopperAttestationReport-claims.txt#L1">hopperAttestationReport-claims.txt:1</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.gpu_link_conn</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L572">spdm_response.rs:572</a></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.id_sku</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L551">spdm_response.rs:551</a></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.lock_switch_status</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L571">spdm_response.rs:571</a></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.manufacturer_id</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L553">spdm_response.rs:553</a></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.measurement_count.&lt;key&gt;</code>
+(Local)</td>
+<td><code>gpu</code></td>
+<td>number</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L317">spdm_response.rs:317</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L235">tcb_claims.md:235</a>
+(by reference)</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/test_data/nvidia/hopperAttestationReport-claims.txt#L1">hopperAttestationReport-claims.txt:1</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.nvdec0_status</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L557">spdm_response.rs:557</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L236">tcb_claims.md:236</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/test_data/nvidia/hopperAttestationReport-claims.txt#L1">hopperAttestationReport-claims.txt:1</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.opaque_data_version</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>number</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L574">spdm_response.rs:574</a></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.position_id</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L570">spdm_response.rs:570</a></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.project</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L563">spdm_response.rs:563</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L237">tcb_claims.md:237</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/test_data/nvidia/hopperAttestationReport-claims.txt#L1">hopperAttestationReport-claims.txt:1</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.project_sku</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L564">spdm_response.rs:564</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L238">tcb_claims.md:238</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/test_data/nvidia/hopperAttestationReport-claims.txt#L1">hopperAttestationReport-claims.txt:1</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.project_sku_mod</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L565">spdm_response.rs:565</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L239">tcb_claims.md:239</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/test_data/nvidia/hopperAttestationReport-claims.txt#L1">hopperAttestationReport-claims.txt:1</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.protected_pcie_status</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L567">spdm_response.rs:567</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L240">tcb_claims.md:240</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/test_data/nvidia/hopperAttestationReport-claims.txt#L1">hopperAttestationReport-claims.txt:1</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.smc</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L555">spdm_response.rs:555</a></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.switch_pdi[]</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>array</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L568">spdm_response.rs:568</a></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.sys_enable_status</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L573">spdm_response.rs:573</a></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.tamper_detection</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L554">spdm_response.rs:554</a></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.vbios_version</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L552">spdm_response.rs:552</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L241">tcb_claims.md:241</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/test_data/nvidia/hopperAttestationReport-claims.txt#L1">hopperAttestationReport-claims.txt:1</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.config.vpr</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L556">spdm_response.rs:556</a></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.dbgstat</code> (Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L52">ear_default_policy_gpu.rego:52</a></td>
+</tr>
+<tr>
+<td><code>nvidia.dbgstat</code> (NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.dbgstat</code> (NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.dbgstat</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.exp</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>number</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/nras_response.rs#L71">nras_response.rs:71</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.gpu_count</code> (NvLocal)</td>
+<td><code>ppcie</code></td>
+<td>number</td>
+<td>constant</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L258">mod.rs:258</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.gpu_count</code> (NvRemote)</td>
+<td><code>ppcie</code></td>
+<td>number</td>
+<td>constant</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L258">mod.rs:258</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.gpu_count</code> (Remote)</td>
+<td><code>ppcie</code></td>
+<td>number</td>
+<td>constant</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L258">mod.rs:258</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.iat</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>number</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/nras_response.rs#L72">nras_response.rs:72</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.iss</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>string</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/nras_response.rs#L73">nras_response.rs:73</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.measres</code> (Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L78">ear_default_policy_gpu.rego:78</a></td>
+</tr>
+<tr>
+<td><code>nvidia.measres</code> (NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.measres</code> (NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.measres</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.measurements.&lt;key&gt;</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L148">mod.rs:148</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L226">tcb_claims.md:226</a>
+(by reference)</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/test_data/nvidia/hopperAttestationReport-claims.txt#L1">hopperAttestationReport-claims.txt:1</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.nbf</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>number</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/nras_response.rs#L74">nras_response.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.secboot</code> (Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L51">ear_default_policy_gpu.rego:51</a></td>
+</tr>
+<tr>
+<td><code>nvidia.secboot</code> (NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.secboot</code> (NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.secboot</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.switch_count</code> (NvLocal)</td>
+<td><code>ppcie</code></td>
+<td>number</td>
+<td>constant</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L258">mod.rs:258</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.switch_count</code> (NvRemote)</td>
+<td><code>ppcie</code></td>
+<td>number</td>
+<td>constant</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L258">mod.rs:258</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.switch_count</code> (Remote)</td>
+<td><code>ppcie</code></td>
+<td>number</td>
+<td>constant</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L258">mod.rs:258</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.uuid</code> (Local)</td>
+<td><code>gpu</code></td>
+<td>string</td>
+<td>request</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L134">mod.rs:134</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L227">tcb_claims.md:227</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/test_data/nvidia/hopperAttestationReport-claims.txt#L1">hopperAttestationReport-claims.txt:1</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-error-details</code> (NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L164">mod.rs:164</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-error-details</code> (NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L164">mod.rs:164</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-error-details</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L164">mod.rs:164</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-arch-check</code> (Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L47">ear_default_policy_gpu.rego:47</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-arch-check</code> (NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/nvat.rs#L401">nvat.rs:401</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-arch-check</code> (NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/nvat.rs#L401">nvat.rs:401</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-arch-check</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-cert-chain-fwid-match</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L43">ear_default_policy_gpu.rego:43</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-cert-chain-fwid-match</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-cert-chain-fwid-match</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-cert-chain-fwid-match</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-cert-chain.x-nvidia-cert-ocsp-status</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L40">ear_default_policy_gpu.rego:40</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-cert-chain.x-nvidia-cert-ocsp-status</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-cert-chain.x-nvidia-cert-ocsp-status</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-cert-chain.x-nvidia-cert-ocsp-status</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-cert-chain.x-nvidia-cert-status</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L41">ear_default_policy_gpu.rego:41</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-cert-chain.x-nvidia-cert-status</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-cert-chain.x-nvidia-cert-status</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-cert-chain.x-nvidia-cert-status</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-nonce-match</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>bool</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L172">mod.rs:172</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/nvat.rs#L400">nvat.rs:400</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-nonce-match</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>bool</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L172">mod.rs:172</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/nvat.rs#L400">nvat.rs:400</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-nonce-match</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>bool</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L172">mod.rs:172</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-parsed</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L44">ear_default_policy_gpu.rego:44</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-parsed</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-parsed</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-parsed</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-signature-verified</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L45">ear_default_policy_gpu.rego:45</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-signature-verified</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-signature-verified</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-attestation-report-signature-verified</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-fetched</code> (Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L66">ear_default_policy_gpu.rego:66</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-fetched</code> (NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-fetched</code> (NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-fetched</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-measurements-available</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L67">ear_default_policy_gpu.rego:67</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-measurements-available</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-measurements-available</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-measurements-available</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-schema-validated</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L68">ear_default_policy_gpu.rego:68</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-schema-validated</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-schema-validated</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-schema-validated</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-signature-verified</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L69">ear_default_policy_gpu.rego:69</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-signature-verified</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-signature-verified</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-signature-verified</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-version-match</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L70">ear_default_policy_gpu.rego:70</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-version-match</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-version-match</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-rim-version-match</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-version</code> (Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L54">ear_default_policy_gpu.rego:54</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-version</code> (NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-version</code> (NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-driver-version</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-switch-pdis[]</code> (NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>array</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L200">mod.rs:200</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-switch-pdis[]</code> (NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>array</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L200">mod.rs:200</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-switch-pdis[]</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>array</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L200">mod.rs:200</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-cert-chain.x-nvidia-cert-ocsp-status</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L63">ear_default_policy_gpu.rego:63</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-cert-chain.x-nvidia-cert-ocsp-status</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-cert-chain.x-nvidia-cert-ocsp-status</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-cert-chain.x-nvidia-cert-ocsp-status</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-cert-chain.x-nvidia-cert-status</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L64">ear_default_policy_gpu.rego:64</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-cert-chain.x-nvidia-cert-status</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-cert-chain.x-nvidia-cert-status</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-cert-chain.x-nvidia-cert-status</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-fetched</code> (Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L72">ear_default_policy_gpu.rego:72</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-fetched</code> (NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-fetched</code> (NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-fetched</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-measurements-available</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L73">ear_default_policy_gpu.rego:73</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-measurements-available</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-measurements-available</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-measurements-available</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-schema-validated</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L74">ear_default_policy_gpu.rego:74</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-schema-validated</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-schema-validated</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-schema-validated</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-signature-verified</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L75">ear_default_policy_gpu.rego:75</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-signature-verified</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-signature-verified</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-signature-verified</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-version-match</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L76">ear_default_policy_gpu.rego:76</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-version-match</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-version-match</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-rim-version-match</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-version</code> (Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_gpu.rego#L53">ear_default_policy_gpu.rego:53</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-version</code> (NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-version</code> (NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-gpu-vbios-version</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-overall-att-result</code> (NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L14">eat.rs:14</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L246">tcb_claims.md:246</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/nvat.rs#L397">nvat.rs:397</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-overall-att-result</code> (NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L14">eat.rs:14</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L246">tcb_claims.md:246</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/nvat.rs#L397">nvat.rs:397</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-overall-att-result</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L14">eat.rs:14</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L246">tcb_claims.md:246</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L133">eat.rs:133</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-arch-check</code> (Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_switch.rego#L47">ear_default_policy_switch.rego:47</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-arch-check</code> (NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-arch-check</code> (NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-arch-check</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-cert-chain-fwid-match</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_switch.rego#L43">ear_default_policy_switch.rego:43</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-cert-chain-fwid-match</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-cert-chain-fwid-match</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-cert-chain-fwid-match</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-cert-chain.x-nvidia-cert-ocsp-status</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_switch.rego#L40">ear_default_policy_switch.rego:40</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-cert-chain.x-nvidia-cert-ocsp-status</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-cert-chain.x-nvidia-cert-ocsp-status</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-cert-chain.x-nvidia-cert-ocsp-status</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-cert-chain.x-nvidia-cert-status</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_switch.rego#L41">ear_default_policy_switch.rego:41</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-cert-chain.x-nvidia-cert-status</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-cert-chain.x-nvidia-cert-status</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-cert-chain.x-nvidia-cert-status</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-nonce-match</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>bool</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L172">mod.rs:172</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-nonce-match</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>bool</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L172">mod.rs:172</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-nonce-match</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>bool</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L172">mod.rs:172</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-parsed</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_switch.rego#L44">ear_default_policy_switch.rego:44</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-parsed</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-parsed</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-parsed</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-signature-verified</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_switch.rego#L45">ear_default_policy_switch.rego:45</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-signature-verified</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-signature-verified</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-attestation-report-signature-verified</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-cert-chain.x-nvidia-cert-ocsp-status</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_switch.rego#L62">ear_default_policy_switch.rego:62</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-cert-chain.x-nvidia-cert-ocsp-status</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-cert-chain.x-nvidia-cert-ocsp-status</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-cert-chain.x-nvidia-cert-ocsp-status</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-cert-chain.x-nvidia-cert-status</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_switch.rego#L63">ear_default_policy_switch.rego:63</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-cert-chain.x-nvidia-cert-status</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-cert-chain.x-nvidia-cert-status</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-cert-chain.x-nvidia-cert-status</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-fetched</code> (Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_switch.rego#L65">ear_default_policy_switch.rego:65</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-fetched</code> (NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-fetched</code> (NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-fetched</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-measurements-available</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_switch.rego#L66">ear_default_policy_switch.rego:66</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-measurements-available</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-measurements-available</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-measurements-available</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-schema-validated</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_switch.rego#L67">ear_default_policy_switch.rego:67</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-schema-validated</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-schema-validated</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-schema-validated</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-signature-verified</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_switch.rego#L68">ear_default_policy_switch.rego:68</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-signature-verified</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-signature-verified</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-signature-verified</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-version-match</code>
+(Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_switch.rego#L69">ear_default_policy_switch.rego:69</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-version-match</code>
+(NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-version-match</code>
+(NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-rim-version-match</code>
+(Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-version</code> (Local)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_switch.rego#L53">ear_default_policy_switch.rego:53</a></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-version</code> (NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-version</code> (NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-bios-version</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/eat.rs#L74">eat.rs:74</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-gpu-pdis[]</code> (NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>array</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L231">mod.rs:231</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-gpu-pdis[]</code> (NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>array</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L231">mod.rs:231</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-gpu-pdis[]</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>array</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L231">mod.rs:231</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-pdi</code> (NvLocal)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L223">mod.rs:223</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-pdi</code> (NvRemote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L223">mod.rs:223</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia.x-nvidia-switch-pdi</code> (Remote)</td>
+<td>`gpu</td>
+<td>switch`</td>
+<td>any</td>
+<td>external-service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L223">mod.rs:223</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L243-L245">tcb_claims.md:243</a>
+(by reference)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="models-and-variants">Models and variants</h2>
+<table>
+<thead>
+<tr>
+<th>model or variant</th>
+<th>accepted by</th>
+<th>unknown value</th>
+<th>visible to policy</th>
+<th>source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hopper GPU, Local mode</td>
+<td>explicit (the only arch Local accepts)</td>
+<td>n/a</td>
+<td>yes: nvidia.arch = Hopper, nvidia.config.*, nvidia.measurements</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L361-L364">mod.rs:361</a></td>
+</tr>
+<tr>
+<td>Blackwell GPU, Local mode</td>
+<td>rejected</td>
+<td>"Device architecture not supported"</td>
+<td>n/a</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L361-L364">mod.rs:361</a></td>
+</tr>
+<tr>
+<td>LS10 switch, Local mode</td>
+<td>rejected</td>
+<td>"Device architecture not supported"</td>
+<td>n/a</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L361-L364">mod.rs:361</a></td>
+</tr>
+<tr>
+<td>Hopper GPU, Remote mode (NRAS)</td>
+<td>explicit enum; verdict by NRAS</td>
+<td>HTTP error from NRAS or nonce mismatch</td>
+<td>yes: NRAS claims (x-nvidia-gpu-arch-check etc.)</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L293-L297">mod.rs:293</a></td>
+</tr>
+<tr>
+<td>Blackwell GPU, Remote mode (NRAS)</td>
+<td>explicit enum; verdict by NRAS</td>
+<td>same</td>
+<td>yes: NRAS claims</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L293-L297">mod.rs:293</a></td>
+</tr>
+<tr>
+<td>LS10 switch, Remote mode (NRAS)</td>
+<td>explicit enum; switch endpoint</td>
+<td>same</td>
+<td>yes: NRAS switch claims (x-nvidia-switch-*)</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L296">mod.rs:296</a></td>
+</tr>
+<tr>
+<td>Hopper / Blackwell GPU, NvLocal and NvRemote (NVAT SDK)</td>
+<td>explicit enum; verdict by the SDK with RIM and OCSP or NRAS</td>
+<td>negative verdict is logged with warn! and claims are still read</td>
+<td>yes: NRAS-style claims</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/nvat.rs#L108-L115">nvat.rs:108</a></td>
+</tr>
+<tr>
+<td>LS10 switch, NvLocal and NvRemote</td>
+<td>explicit enum</td>
+<td>same</td>
+<td>yes: NRAS-style claims</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/nvat.rs#L113">nvat.rs:113</a></td>
+</tr>
+<tr>
+<td>any other arch string</td>
+<td>rejected (inferred: not in the serde enum)</td>
+<td>"Failed to deserialize the NVIDIA device evidence"</td>
+<td>n/a</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L105-L113">mod.rs:105</a></td>
+</tr>
+<tr>
+<td>SPDM 1.1 (0x11)</td>
+<td>explicit (Local mode)</td>
+<td>"SPDM version {v} not supported"</td>
+<td>no</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L35-L36">mod.rs:35</a></td>
+</tr>
+<tr>
+<td>opaque-data type codes 1-25 and 32-36</td>
+<td>explicit closed list (Local mode)</td>
+<td>"Invalid OpaqueDataType {n}"</td>
+<td>yes: nvidia.config.<name></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/spdm_response.rs#L203-L204">spdm_response.rs:203</a></td>
+</tr>
+<tr>
+<td>NVIDIA Device Identity CA (embedded root)</td>
+<td>explicit fingerprint match (Local mode)</td>
+<td>"Root CA in the certificate chain is not trusted"</td>
+<td>no</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/cert_chain.rs#L19-L20">cert_chain.rs:19</a></td>
+</tr>
+<tr>
+<td>PPCIE topology (8 GPUs + 4 switches)</td>
+<td>explicit counts</td>
+<td>not a PPCIE set: no ppcie claim set is added (no error)</td>
+<td>yes: class ppcie with switch_count and gpu_count</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L187-L261">mod.rs:187</a></td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

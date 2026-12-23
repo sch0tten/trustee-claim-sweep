@@ -1,0 +1,15 @@
+tee,enum_variant,verifier_module,cargo_feature,basis
+snp,Snp,snp,snp-verifier,kbs-types 1de87bd lib.rs:41-42
+tdx,Tdx,tdx,tdx-verifier,kbs-types lib.rs:43-44
+sgx,Sgx,sgx,sgx-verifier,kbs-types lib.rs:39-40
+cca,Cca,cca,cca-verifier,kbs-types lib.rs:45-47
+csv,Csv,csv,csv-verifier,kbs-types lib.rs:48-50
+se,Se,se,se-verifier,kbs-types lib.rs:51-53
+az-snp-vtpm,AzSnpVtpm,az_snp_vtpm,az-snp-vtpm-verifier,kbs-types lib.rs:30-33
+az-tdx-vtpm,AzTdxVtpm,az_tdx_vtpm,az-tdx-vtpm-verifier,kbs-types lib.rs:34-36
+nvidia,Nvidia,nvidia,nvidia-verifier,kbs-types lib.rs:37-38
+nvidia-dpu,NvidiaDpu,nvidia_dpu,nvidia-dpu-verifier,kbs-types lib.rs:59-62
+hygondcu,HygonDcu,hygon_dcu,hygon-dcu-verifier,kbs-types lib.rs:55-57
+tpm,Tpm,tpm,tpm-verifier,kbs-types lib.rs:64-66
+sample,Sample,sample,,kbs-types lib.rs:68-71
+sampledevice,SampleDevice,sample_device,,kbs-types lib.rs:72-73

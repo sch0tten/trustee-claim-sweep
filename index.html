@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Trustee evidence claims</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+  <link rel="stylesheet" href="report.css" />
+</head>
+<body>
+<div class="bar"><a href="index.html">Trustee evidence claims</a><span>December 23, 2026</span></div><div class="page"><main class="doc report">
+<header hidden>
+<h1 class="title">Trustee evidence claims</h1>
+</header>
+<h1
+id="trustee-evidence-claims-what-is-exposed-and-how-it-is-documented">Trustee
+evidence claims: what is exposed and how it is documented</h1>
+<table>
+<tbody>
+<tr>
+<td>Date</td>
+<td>December 23, 2026</td>
+</tr>
+<tr>
+<td>Prepared by</td>
+<td>Stefano Schotten</td>
+</tr>
+<tr>
+<td>Subject</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/tree/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990">confidential-containers/trustee</a>,
+commit <code>98e71e7a</code></td>
+</tr>
+<tr>
+<td>Related</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/issues/1781">Issue
+#1781</a>: a consistent principle for exposing evidence claims to
+appraisal policies</td>
+</tr>
+<tr>
+<td>Status</td>
+<td>Draft for discussion</td>
+</tr>
+</tbody>
+</table>
+<p>Every reference found during the sweep is linked, claim by claim, in
+the per-verifier pages of <a
+href="#appendix-a-claims-by-verifier">Appendix A</a>.</p>
+<h2 id="1-purpose">1. Purpose</h2>
+<p>This report records which evidence claims Trustee makes available to
+appraisal policies today, how the verifiers that emit them are grouped
+into classes, and how each claim is documented. It gives the discussion
+in #1781 a common, checkable starting point.</p>
+<h2 id="2-background">2. Background</h2>
+<p>Issue #1781 asks what criteria should decide whether an evidence
+field is exposed as a claim. Both options on the table rely on the
+claims reference (<code>tcb_claims.md</code>) to tell users what is
+available and what it means.</p>
+<p>During that discussion I offered to map what Trustee exposes today
+and bring it back. The maintainers welcomed it. This report is that
+map.</p>
+<h2 id="3-objective">3. Objective</h2>
+<ol type="1">
+<li>List every claim each verifier emits, with the line of code that
+emits it.</li>
+<li>Show how the verifiers are grouped into classes, since the class
+selects the policy.</li>
+<li>For each claim, show how the documentation covers it.</li>
+</ol>
+<p>The report describes the current state. It does not propose which
+claims should be exposed.</p>
+<h2 id="4-scope">4. Scope</h2>
+<ul>
+<li>All 14 verifiers in the repository at the commit above.</li>
+<li>A claim is a leaf value under a verifier's own key in the policy
+input, for example <code>snp.measurement</code>. A claim emitted in more
+than one verifier mode is counted once.</li>
+<li>Documentation means the Markdown files in the repository.</li>
+<li>Built-in policies are the 4 default policies shipped with the
+attestation service.</li>
+</ul>
+<h2 id="5-method">5. Method</h2>
+<p>The repository was swept on December 23, 2026, at the commit above.
+For each verifier, four things were read from the source:</p>
+<ol type="1">
+<li><strong>Claims.</strong> Every claim the verifier emits, with the
+line that emits it.</li>
+<li><strong>Class.</strong> The class the verifier returns, and the
+policy that class selects.</li>
+<li><strong>Trust anchor.</strong> Where the verifier takes the root of
+trust it checks the evidence against.</li>
+<li><strong>Documentation.</strong> Whether the repository's
+documentation describes each claim.</li>
+</ol>
+<p>Each claim has one documentation status:</p>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Documented</td>
+<td>The documentation describes the claim, directly or by pointing to
+where it is described.</td>
+</tr>
+<tr>
+<td>Partially documented</td>
+<td>The documentation describes the claim under a name the policy input
+does not use.</td>
+</tr>
+<tr>
+<td>Not documented</td>
+<td>The documentation does not mention the claim.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="6-summary">6. Summary</h2>
+<ul>
+<li><strong>14 verifiers, 6 classes.</strong></li>
+<li><strong>Ten of the 14 verifiers return the class
+<code>cpu</code>.</strong> Not all of them verify a CPU report:
+<code>tpm</code> verifies a TPM quote, and <code>az-snp-vtpm</code> and
+<code>az-tdx-vtpm</code> verify a vTPM quote together with a CPU
+report.</li>
+<li><strong>One built-in policy, <code>default_cpu</code>, is selected
+for all ten.</strong> It has rules for eight of them.</li>
+<li><strong>Each verifier names its own class.</strong> There is no
+fixed list: <code>nvidia-dpu</code> and <code>dcu</code> are each
+defined by the one verifier that returns them.</li>
+<li><strong>397 claims emitted:</strong> 350 documented, 30 partially
+documented, 17 not documented.</li>
+</ul>
+<h2 id="7-classes">7. Classes</h2>
+<p><strong>Each verifier names its own class.</strong> A class is a
+plain string the verifier returns with its claims. It is not chosen from
+a fixed list and its value is not validated. <code>nvidia-dpu</code> and
+<code>dcu</code> are each defined by the one verifier that returns
+them.</p>
+<p><strong>The class decides which policy runs.</strong> The policy name
+is built as <code>&lt;policy id&gt;_&lt;class&gt;</code>. Four policies
+are built in. For a class without one, the operator sets a policy under
+that name; until then, attestation for that class fails with "policy not
+found".</p>
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Returned by</th>
+<th>Built-in policy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>cpu</code></td>
+<td><code>snp</code>, <code>tdx</code>, <code>sgx</code>,
+<code>cca</code>, <code>csv</code>, <code>se</code>,
+<code>az-snp-vtpm</code>, <code>az-tdx-vtpm</code>, <code>tpm</code>,
+<code>sample</code></td>
+<td><code>default_cpu</code></td>
+</tr>
+<tr>
+<td><code>gpu</code></td>
+<td><code>sampledevice</code>, <code>nvidia</code></td>
+<td><code>default_gpu</code></td>
+</tr>
+<tr>
+<td><code>nvidia-dpu</code></td>
+<td><code>nvidia-dpu</code></td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>dcu</code></td>
+<td><code>hygondcu</code></td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>switch</code></td>
+<td><code>nvidia</code></td>
+<td><code>default_switch</code></td>
+</tr>
+<tr>
+<td><code>ppcie</code></td>
+<td><code>nvidia</code></td>
+<td><code>default_ppcie</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong><code>cpu</code> is the primary class, and it carries more
+than CPUs.</strong> Ten of the 14 verifiers return it. The KBS reads the
+guest's public key from the first <code>cpu</code> entry of the token,
+which the documentation calls the primary attester. The built-in policy
+<code>default_cpu</code> is selected for all ten and has rules for eight
+of them; <code>sgx</code> and <code>csv</code> receive its default
+values. Covering all of this is likely to need a wider set of domains
+than one class.</p>
+<p>The figure places each verifier by its class and by where it takes
+its trust anchor from. A verifier with more than one mode appears once
+per mode.</p>
+<p><img src="classes.svg"
+alt="Verifiers by class and by where the trust anchor comes from" /></p>
+<p>What the figure shows:</p>
+<ul>
+<li><strong><code>cpu</code> spans six of the seven sources of
+trust.</strong> It covers reports signed by the processor's TEE, vTPM
+quotes tied to such a report, a TPM quote on its own, and the sample
+verifier.</li>
+<li><strong>The two Azure verifiers land in different rows.</strong>
+They share one vTPM implementation. For the hardware report, one uses
+certificates built into Trustee and the other uses Intel's service and
+library.</li>
+<li><strong><code>nvidia</code> is one verifier in three
+classes.</strong> Its four modes use three different sources: NVIDIA's
+remote service, NVIDIA's SDK with a reference-value store, and a
+certificate built into Trustee.</li>
+</ul>
+<p>The source lines for this section are in <a
+href="#appendix-c-sources-for-section-7">Appendix C</a>.</p>
+<h2 id="8-considerations">8. Considerations</h2>
+<p>This report is a snapshot of the claims and the verifiers as they are
+today. It proposes no change.</p>
+<p>With the snapshot in hand, two discussions can start. In my view:</p>
+<ol type="1">
+<li><strong>A documentation standard, as a requirement.</strong> Every
+claim a verifier emits is described in the claims reference, under the
+name the policy input uses.</li>
+<li><strong>Starting to break up the <code>cpu</code> class.</strong> A
+physical socket, a core and a cloud provider's core have different
+features and different uses. Today they share one class.</li>
+</ol>
+<p>Acting on these two is likely to raise the semantic value of the
+claims as a result, without pursuing it directly.</p>
+<p>Two cases show what the second point means in practice:</p>
+<ul>
+<li><strong>Google Cloud.</strong> I use it daily for lab validation. A
+TDX guest there is verified by <code>tdx</code> under the class
+<code>cpu</code>, the same as a TDX guest on a server I own. A verifier
+for Google's vTPM could be contributed and could return <code>cpu</code>
+as well, since each verifier names its own class.</li>
+<li><strong>NVIDIA Vera.</strong> The CPU is reported to implement Arm
+CCA. With the code as it is, its evidence would be handled by
+<code>cca</code> under the class <code>cpu</code>, while the GPUs and
+switches beside it are appraised under <code>gpu</code>,
+<code>switch</code> and <code>ppcie</code>.</li>
+</ul>
+<h2 id="appendix-a-claims-by-verifier">Appendix A. Claims by
+verifier</h2>
+<p>Every claim, with the line that emits it and the line that documents
+it, plus the tests and built-in policies that use it.</p>
+<p><a href="by-verifier/snp.html"><code>snp</code></a>, <a
+href="by-verifier/tdx.html"><code>tdx</code></a>, <a
+href="by-verifier/sgx.html"><code>sgx</code></a>, <a
+href="by-verifier/cca.html"><code>cca</code></a>, <a
+href="by-verifier/csv.html"><code>csv</code></a>, <a
+href="by-verifier/se.html"><code>se</code></a>, <a
+href="by-verifier/az-snp-vtpm.html"><code>az-snp-vtpm</code></a>, <a
+href="by-verifier/az-tdx-vtpm.html"><code>az-tdx-vtpm</code></a>, <a
+href="by-verifier/nvidia.html"><code>nvidia</code></a>, <a
+href="by-verifier/nvidia-dpu.html"><code>nvidia-dpu</code></a>, <a
+href="by-verifier/hygondcu.html"><code>hygondcu</code></a>, <a
+href="by-verifier/tpm.html"><code>tpm</code></a>, <a
+href="by-verifier/sample.html"><code>sample</code></a>, <a
+href="by-verifier/sampledevice.html"><code>sampledevice</code></a></p>
+<h2 id="appendix-b-data">Appendix B. Data</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="claims.csv">claims.csv</a></td>
+<td>Every claim: type, origin, when it is present, and where it is
+emitted, documented, tested and used</td>
+</tr>
+<tr>
+<td><a href="verifiers.csv">verifiers.csv</a></td>
+<td>The verifiers and the code module behind each</td>
+</tr>
+</tbody>
+</table>
+<h2 id="appendix-c-sources-for-section-7">Appendix C. Sources for
+section 7</h2>
+<table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A class is a plain string</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/lib.rs#L247">lib.rs:247</a></td>
+</tr>
+<tr>
+<td>The verifier returns the class with its claims</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/lib.rs#L333">lib.rs:333</a></td>
+</tr>
+<tr>
+<td><code>nvidia-dpu</code> defines its class</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia_dpu/mod.rs#L39">nvidia_dpu/mod.rs:39</a></td>
+</tr>
+<tr>
+<td><code>dcu</code> is defined by <code>hygondcu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/hygon_dcu/mod.rs#L23">hygon_dcu/mod.rs:23</a></td>
+</tr>
+<tr>
+<td>Which verifier returns which class</td>
+<td>column <code>tee_class_source</code> of <a
+href="claims.csv">claims.csv</a></td>
+</tr>
+<tr>
+<td>The class value is not validated</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/lib.rs#L247">lib.rs:247</a></td>
+</tr>
+<tr>
+<td>Without a policy under that name, evaluation fails</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/policy-engine/src/lib.rs#L82-L84">policy-engine/lib.rs:82-84</a></td>
+</tr>
+<tr>
+<td>Token entries are named by class and index</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/broker.rs#L330-L335">broker.rs:330-335</a></td>
+</tr>
+<tr>
+<td>The KBS reads the public key from <code>cpu0</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/kbs/src/token/mod.rs#L21-L25">kbs/token/mod.rs:21-25</a></td>
+</tr>
+<tr>
+<td><code>cpu0</code> is called the primary attester</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/attestation_token.md#L16">attestation_token.md:16</a></td>
+</tr>
+<tr>
+<td><code>default_cpu</code> defaults, applied when no rule matches</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_cpu.rego#L17-L47">ear_default_policy_cpu.rego:17-47</a></td>
+</tr>
+<tr>
+<td>The policy name is built from the class</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/broker.rs#L193">broker.rs:193</a></td>
+</tr>
+<tr>
+<td>Four policies are built in</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/broker.rs#L78-L100">broker.rs:78-100</a></td>
+</tr>
+<tr>
+<td>An operator can set a policy</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/lib.rs#L173">lib.rs:173</a></td>
+</tr>
+<tr>
+<td><code>default_cpu</code> tells verifiers apart by the key present in
+the input</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_cpu.rego#L306-L308">ear_default_policy_cpu.rego:306-308</a></td>
+</tr>
+<tr>
+<td><code>az-tdx-vtpm</code> uses the vTPM functions of
+<code>az-snp-vtpm</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/az_tdx_vtpm/mod.rs#L9">az_tdx_vtpm/mod.rs:9</a></td>
+</tr>
+<tr>
+<td><code>az-snp-vtpm</code> validates against built-in AMD
+certificates</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/az_snp_vtpm/mod.rs#L269-L289">az_snp_vtpm/mod.rs:269-289</a></td>
+</tr>
+<tr>
+<td><code>az-tdx-vtpm</code> uses Intel's service and library</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/az_tdx_vtpm/mod.rs#L80-L89">az_tdx_vtpm/mod.rs:80-89</a></td>
+</tr>
+<tr>
+<td><code>nvidia</code> <code>NvLocal</code> uses a RIM store and an
+OCSP service</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/nvat.rs#L226-L247">nvat.rs:226-247</a></td>
+</tr>
+</tbody>
+</table>
+<p>Points of the figure:</p>
+<table>
+<thead>
+<tr>
+<th>Where the trust anchor comes from</th>
+<th>Verifier</th>
+<th>Class</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Certificate built into Trustee</td>
+<td><code>snp</code></td>
+<td><code>cpu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/snp/mod.rs#L79-L81">snp/mod.rs:79-81</a></td>
+</tr>
+<tr>
+<td>Certificate built into Trustee</td>
+<td><code>csv</code></td>
+<td><code>cpu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L83">csv/mod.rs:83</a></td>
+</tr>
+<tr>
+<td>Certificate built into Trustee</td>
+<td><code>az-snp-vtpm</code></td>
+<td><code>cpu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/az_snp_vtpm/mod.rs#L277">az_snp_vtpm/mod.rs:277</a></td>
+</tr>
+<tr>
+<td>Certificate built into Trustee</td>
+<td><code>nvidia Local</code></td>
+<td><code>gpu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/cert_chain.rs#L20">nvidia/cert_chain.rs:20</a></td>
+</tr>
+<tr>
+<td>Vendor's verification library</td>
+<td><code>tdx</code></td>
+<td><code>cpu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/tdx/mod.rs#L58">tdx/mod.rs:58</a></td>
+</tr>
+<tr>
+<td>Vendor's verification library</td>
+<td><code>sgx</code></td>
+<td><code>cpu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/sgx/mod.rs#L59">sgx/mod.rs:59</a></td>
+</tr>
+<tr>
+<td>Vendor's verification library</td>
+<td><code>az-tdx-vtpm</code></td>
+<td><code>cpu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/az_tdx_vtpm/mod.rs#L89">az_tdx_vtpm/mod.rs:89</a></td>
+</tr>
+<tr>
+<td>Vendor's verification library</td>
+<td><code>nvidia NvLocal</code></td>
+<td><code>gpu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/nvat.rs#L133">nvidia/nvat.rs:133</a></td>
+</tr>
+<tr>
+<td>Vendor's verification library</td>
+<td><code>nvidia NvLocal</code></td>
+<td><code>switch</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/nvat.rs#L171">nvidia/nvat.rs:171</a></td>
+</tr>
+<tr>
+<td>Vendor's verification library</td>
+<td><code>hygondcu</code></td>
+<td><code>dcu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/hygon_dcu/mod.rs#L50">hygon_dcu/mod.rs:50</a></td>
+</tr>
+<tr>
+<td>File set by the operator</td>
+<td><code>se</code></td>
+<td><code>cpu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/se/ibmse.rs#L521-L534">se/ibmse.rs:521-534</a></td>
+</tr>
+<tr>
+<td>File set by the operator</td>
+<td><code>cca local</code></td>
+<td><code>cpu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/cca/local.rs#L24-L29">cca/local.rs:24-29</a></td>
+</tr>
+<tr>
+<td>File set by the operator</td>
+<td><code>nvidia-dpu</code></td>
+<td><code>nvidia-dpu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia_dpu/verifier.rs#L65">nvidia_dpu/verifier.rs:65</a></td>
+</tr>
+<tr>
+<td>Remote verification service</td>
+<td><code>cca remote</code></td>
+<td><code>cpu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/cca/remote.rs#L33-L37">cca/remote.rs:33-37</a></td>
+</tr>
+<tr>
+<td>Remote verification service</td>
+<td><code>nvidia Remote</code></td>
+<td><code>gpu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L315">nvidia/mod.rs:315</a></td>
+</tr>
+<tr>
+<td>Remote verification service</td>
+<td><code>nvidia NvRemote</code></td>
+<td><code>gpu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/nvat.rs#L139">nvidia/nvat.rs:139</a></td>
+</tr>
+<tr>
+<td>Remote verification service</td>
+<td><code>nvidia Remote</code></td>
+<td><code>switch</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L315">nvidia/mod.rs:315</a></td>
+</tr>
+<tr>
+<td>Remote verification service</td>
+<td><code>nvidia NvRemote</code></td>
+<td><code>switch</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/nvat.rs#L177-L179">nvidia/nvat.rs:177-179</a></td>
+</tr>
+<tr>
+<td>Key supplied with the evidence</td>
+<td><code>tpm</code></td>
+<td><code>cpu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/tpm/mod.rs#L241-L244">tpm/mod.rs:241-244</a></td>
+</tr>
+<tr>
+<td>No signature check</td>
+<td><code>sample</code></td>
+<td><code>cpu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/sample/mod.rs#L56">sample/mod.rs:56</a></td>
+</tr>
+<tr>
+<td>No signature check</td>
+<td><code>sampledevice</code></td>
+<td><code>gpu</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/sample_device/mod.rs#L51">sample_device/mod.rs:51</a></td>
+</tr>
+<tr>
+<td>Derived from other devices' results</td>
+<td><code>nvidia</code></td>
+<td><code>ppcie</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia/mod.rs#L187-L191">nvidia/mod.rs:187-191</a></td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

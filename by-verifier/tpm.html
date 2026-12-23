@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Trustee evidence claims</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+  <link rel="stylesheet" href="../report.css" />
+</head>
+<body>
+<div class="bar"><a href="../index.html">Trustee evidence claims</a><span>December 23, 2026</span></div><div class="page"><main class="doc">
+<header hidden>
+<h1 class="title">Trustee evidence claims</h1>
+</header>
+<h1 id="tpm"><code>tpm</code></h1>
+<p><a href="../index.html">Trustee claims</a>, swept on December 23,
+2026. Empty cell = none found.</p>
+<table>
+<thead>
+<tr>
+<th>claim</th>
+<th>class</th>
+<th>type</th>
+<th>origin</th>
+<th>emitted at</th>
+<th>documented</th>
+<th>tested</th>
+<th>default policy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>init_data</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/tpm/mod.rs#L271">mod.rs:271</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L18">tcb_claims.md:18</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/tpm/mod.rs#L332">mod.rs:332</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>init_data_claims.&lt;key&gt;</code></td>
+<td><code>cpu</code></td>
+<td>any</td>
+<td>request</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/lib.rs#L371">lib.rs:371</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/attestation_token.md#L64">attestation_token.md:64</a>
+(by reference)</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/integration-tests/tests/init_data.rs#L125">init_data.rs:125</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>init_data_claims.agent_policy_claims</code></td>
+<td><code>cpu</code></td>
+<td>object</td>
+<td>request</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/lib.rs#L392">lib.rs:392</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/attestation_token.md#L66">attestation_token.md:66</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/integration-tests/tests/init_data.rs#L239">init_data.rs:239</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_cpu.rego#L407">ear_default_policy_cpu.rego:407</a></td>
+</tr>
+<tr>
+<td><code>report_data</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/tpm/mod.rs#L272">mod.rs:272</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L17">tcb_claims.md:17</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/tpm/mod.rs#L336">mod.rs:336</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>runtime_data_claims.&lt;key&gt;</code></td>
+<td><code>cpu</code></td>
+<td>any</td>
+<td>request</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/lib.rs#L353">lib.rs:353</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/kbs/docs/attestation_token_verification.md#L137">attestation_token_verification.md:137</a>
+(by reference)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>tpm.ak_public</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>request</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/tpm/mod.rs#L273">mod.rs:273</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L305">tcb_claims.md:305</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/tpm/mod.rs#L340">mod.rs:340</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_cpu.rego#L316">ear_default_policy_cpu.rego:316</a></td>
+</tr>
+<tr>
+<td><code>tpm.init_data</code></td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L302">tcb_claims.md:302</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>tpm.pcr&lt;NN&gt;</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/tpm/mod.rs#L217">mod.rs:217</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L304">tcb_claims.md:304</a></td>
+<td></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/ear_token/ear_default_policy_cpu.rego#L314">ear_default_policy_cpu.rego:314</a></td>
+</tr>
+<tr>
+<td><code>tpm.report_data</code></td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L303">tcb_claims.md:303</a></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="models-and-variants">Models and variants</h2>
+<table>
+<thead>
+<tr>
+<th>model or variant</th>
+<th>accepted by</th>
+<th>unknown value</th>
+<th>visible to policy</th>
+<th>source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TPM 2.0 device (any vendor)</td>
+<td>generic: no vendor / EK check; AK supplied in evidence</td>
+<td>n/a</td>
+<td>yes: tpm.ak_public (trust decided by policy)</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/tpm/mod.rs#L28-L32">mod.rs:28</a></td>
+</tr>
+<tr>
+<td>RSA-SSA quote signature</td>
+<td>explicit</td>
+<td>"Unsupported signature type, expected RSA-SSA"</td>
+<td>no</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/tpm/mod.rs#L78-L81">mod.rs:78</a></td>
+</tr>
+<tr>
+<td>SHA-256 bank with 24 PCRs</td>
+<td>explicit</td>
+<td>"TPM quote must contain 24 PCR values, got {n}"</td>
+<td>yes: tpm.pcr00..pcr23</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/tpm/mod.rs#L25">mod.rs:25</a></td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

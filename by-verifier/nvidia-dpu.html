@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Trustee evidence claims</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+  <link rel="stylesheet" href="../report.css" />
+</head>
+<body>
+<div class="bar"><a href="../index.html">Trustee evidence claims</a><span>December 23, 2026</span></div><div class="page"><main class="doc">
+<header hidden>
+<h1 class="title">Trustee evidence claims</h1>
+</header>
+<h1 id="nvidia-dpu"><code>nvidia-dpu</code></h1>
+<p><a href="../index.html">Trustee claims</a>, swept on December 23,
+2026. Empty cell = none found.</p>
+<table>
+<thead>
+<tr>
+<th>claim</th>
+<th>class</th>
+<th>type</th>
+<th>origin</th>
+<th>emitted at</th>
+<th>documented</th>
+<th>tested</th>
+<th>default policy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>nvidia-dpu.accumulated_fwid</code></td>
+<td><code>nvidia-dpu</code></td>
+<td>string</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia_dpu/verifier.rs#L51">verifier.rs:51</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L260">tcb_claims.md:260</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia-dpu.alias_timestamp</code></td>
+<td><code>nvidia-dpu</code></td>
+<td>number</td>
+<td>certificate</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia_dpu/verifier.rs#L53">verifier.rs:53</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L261">tcb_claims.md:261</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia-dpu.device_class</code></td>
+<td><code>nvidia-dpu</code></td>
+<td>string</td>
+<td>certificate</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia_dpu/verifier.rs#L47">verifier.rs:47</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L258">tcb_claims.md:258</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia-dpu.device_serial</code></td>
+<td><code>nvidia-dpu</code></td>
+<td>string</td>
+<td>certificate</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia_dpu/verifier.rs#L45">verifier.rs:45</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L257">tcb_claims.md:257</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia-dpu.firmware_layers_count</code></td>
+<td><code>nvidia-dpu</code></td>
+<td>number</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia_dpu/verifier.rs#L49">verifier.rs:49</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L259">tcb_claims.md:259</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>nvidia-dpu.session_nonce</code></td>
+<td><code>nvidia-dpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia_dpu/mod.rs#L155">mod.rs:155</a></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="models-and-variants">Models and variants</h2>
+<table>
+<thead>
+<tr>
+<th>model or variant</th>
+<th>accepted by</th>
+<th>unknown value</th>
+<th>visible to policy</th>
+<th>source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BlueField DPU (bluefield3 named in comments only)</td>
+<td>generic: any P-384 DICE chain under the configured root CA</td>
+<td>no model error; missing CN gives device_class "unknown"</td>
+<td>yes: nvidia-dpu.device_class (DeviceID Subject CN)</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/nvidia_dpu/mod.rs#L54-L55">mod.rs:54</a></td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Trustee evidence claims</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+  <link rel="stylesheet" href="../report.css" />
+</head>
+<body>
+<div class="bar"><a href="../index.html">Trustee evidence claims</a><span>December 23, 2026</span></div><div class="page"><main class="doc">
+<header hidden>
+<h1 class="title">Trustee evidence claims</h1>
+</header>
+<h1 id="csv"><code>csv</code></h1>
+<p><a href="../index.html">Trustee claims</a>, swept on December 23,
+2026. Empty cell = none found.</p>
+<table>
+<thead>
+<tr>
+<th>claim</th>
+<th>class</th>
+<th>type</th>
+<th>origin</th>
+<th>emitted at</th>
+<th>documented</th>
+<th>tested</th>
+<th>default policy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>csv.anonce</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L178">mod.rs:178</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L343">tcb_claims.md:343</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.build</code></td>
+<td><code>cpu</code></td>
+<td>any</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L209">mod.rs:209</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L350">tcb_claims.md:350</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.measure</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L175">mod.rs:175</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L342">tcb_claims.md:342</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.mnonce</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L174">mod.rs:174</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L341">tcb_claims.md:341</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.policy.api_major</code></td>
+<td><code>cpu</code></td>
+<td>any</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L167">mod.rs:167</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L335">tcb_claims.md:335</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.policy.api_minor</code></td>
+<td><code>cpu</code></td>
+<td>any</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L168">mod.rs:168</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L336">tcb_claims.md:336</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.policy.asid_reuse</code></td>
+<td><code>cpu</code></td>
+<td>any</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L164">mod.rs:164</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L332">tcb_claims.md:332</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.policy.cek_version</code></td>
+<td><code>cpu</code></td>
+<td>any</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L166">mod.rs:166</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L334">tcb_claims.md:334</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.policy.csv</code></td>
+<td><code>cpu</code></td>
+<td>any</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L162">mod.rs:162</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L330">tcb_claims.md:330</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.policy.csv3</code></td>
+<td><code>cpu</code></td>
+<td>any</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L163">mod.rs:163</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L331">tcb_claims.md:331</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.policy.domain</code></td>
+<td><code>cpu</code></td>
+<td>any</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L161">mod.rs:161</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L329">tcb_claims.md:329</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.policy.es</code></td>
+<td><code>cpu</code></td>
+<td>any</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L159">mod.rs:159</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L327">tcb_claims.md:327</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.policy.hsk_version</code></td>
+<td><code>cpu</code></td>
+<td>any</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L165">mod.rs:165</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L333">tcb_claims.md:333</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.policy.nodbg</code></td>
+<td><code>cpu</code></td>
+<td>any</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L157">mod.rs:157</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L325">tcb_claims.md:325</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.policy.noks</code></td>
+<td><code>cpu</code></td>
+<td>any</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L158">mod.rs:158</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L326">tcb_claims.md:326</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.policy.nosend</code></td>
+<td><code>cpu</code></td>
+<td>any</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L160">mod.rs:160</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L328">tcb_claims.md:328</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.report_data</code></td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L340">tcb_claims.md:340</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.reserved0</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L211">mod.rs:211</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L352">tcb_claims.md:352</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.reserved1</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L217">mod.rs:217</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L358">tcb_claims.md:358</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.rtmr&lt;N&gt;</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L212">mod.rs:212</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L353">tcb_claims.md:353</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.rtmr_version</code></td>
+<td><code>cpu</code></td>
+<td>any</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L210">mod.rs:210</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L351">tcb_claims.md:351</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.serial_number</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>request</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L179">mod.rs:179</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L346">tcb_claims.md:346</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.sig_algo</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L177">mod.rs:177</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L345">tcb_claims.md:345</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.sig_usage</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L176">mod.rs:176</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L344">tcb_claims.md:344</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.uefi_event_logs[].details.data.content</code></td>
+<td><code>cpu</code></td>
+<td>any</td>
+<td>eventlog</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/src/ccel/event_tag.rs#L59">event_tag.rs:59</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L389">tcb_claims.md:389</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/test_data/CCEL_AAEL_alibabacloud_out.json#L1335">CCEL_AAEL_alibabacloud_out.json:1335</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.uefi_event_logs[].details.data.domain</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>eventlog</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/src/ccel/event_tag.rs#L57">event_tag.rs:57</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L387">tcb_claims.md:387</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/test_data/CCEL_AAEL_alibabacloud_out.json#L1336">CCEL_AAEL_alibabacloud_out.json:1336</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.uefi_event_logs[].details.data.operation</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>eventlog</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/src/ccel/event_tag.rs#L58">event_tag.rs:58</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L388">tcb_claims.md:388</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/test_data/CCEL_AAEL_alibabacloud_out.json#L1337">CCEL_AAEL_alibabacloud_out.json:1337</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.uefi_event_logs[].details.device_paths[]</code></td>
+<td><code>cpu</code></td>
+<td>array</td>
+<td>eventlog</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/src/lib.rs#L67">lib.rs:67</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L384">tcb_claims.md:384</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/test_data/CCEL_data_csv_out.json#L374">CCEL_data_csv_out.json:374</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.uefi_event_logs[].details.string</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>eventlog</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/src/lib.rs#L49">lib.rs:49</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L378">tcb_claims.md:378</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/test_data/CCEL_data_csv_out.json#L303">CCEL_data_csv_out.json:303</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.uefi_event_logs[].details.unicode_name</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>eventlog</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/src/lib.rs#L52">lib.rs:52</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L379">tcb_claims.md:379</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/test_data/CCEL_data_csv_out.json#L5">CCEL_data_csv_out.json:5</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.uefi_event_logs[].details.unicode_name_length</code></td>
+<td><code>cpu</code></td>
+<td>number</td>
+<td>eventlog</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/src/lib.rs#L55">lib.rs:55</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L380">tcb_claims.md:380</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/test_data/CCEL_data_csv_out.json#L6">CCEL_data_csv_out.json:6</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.uefi_event_logs[].details.variable_data</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>eventlog</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/src/lib.rs#L58">lib.rs:58</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L381">tcb_claims.md:381</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/test_data/CCEL_data_csv_out.json#L7">CCEL_data_csv_out.json:7</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.uefi_event_logs[].details.variable_data_length</code></td>
+<td><code>cpu</code></td>
+<td>number</td>
+<td>eventlog</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/src/lib.rs#L61">lib.rs:61</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L382">tcb_claims.md:382</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/test_data/CCEL_data_csv_out.json#L8">CCEL_data_csv_out.json:8</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.uefi_event_logs[].details.variable_name</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>eventlog</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/src/lib.rs#L64">lib.rs:64</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L383">tcb_claims.md:383</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/test_data/CCEL_data_csv_out.json#L9">CCEL_data_csv_out.json:9</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.uefi_event_logs[].digest_matches_event</code></td>
+<td><code>cpu</code></td>
+<td>bool</td>
+<td>eventlog</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/src/lib.rs#L31">lib.rs:31</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L372">tcb_claims.md:372</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/test_data/CCEL_data_csv_out.json#L11">CCEL_data_csv_out.json:11</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.uefi_event_logs[].digests[].alg</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>eventlog</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/src/lib.rs#L41">lib.rs:41</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L374">tcb_claims.md:374</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/test_data/CCEL_data_csv_out.json#L14">CCEL_data_csv_out.json:14</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.uefi_event_logs[].digests[].digest</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>eventlog</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/src/lib.rs#L43">lib.rs:43</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L375">tcb_claims.md:375</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/test_data/CCEL_data_csv_out.json#L15">CCEL_data_csv_out.json:15</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.uefi_event_logs[].event</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>eventlog</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/src/lib.rs#L33">lib.rs:33</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L376">tcb_claims.md:376</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/test_data/CCEL_data_csv_out.json#L18">CCEL_data_csv_out.json:18</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.uefi_event_logs[].event_type</code></td>
+<td></td>
+<td></td>
+<td></td>
+<td>not emitted</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L371">tcb_claims.md:371</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.uefi_event_logs[].index</code></td>
+<td><code>cpu</code></td>
+<td>number</td>
+<td>eventlog</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/src/lib.rs#L34">lib.rs:34</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L370">tcb_claims.md:370</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/test_data/CCEL_data_csv_out.json#L19">CCEL_data_csv_out.json:19</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.uefi_event_logs[].type_name</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>eventlog</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/src/lib.rs#L35">lib.rs:35</a></td>
+<td>spelled <code>csv.uefi_event_logs[].event_type</code></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/eventlog/test_data/CCEL_data_csv_out.json#L20">CCEL_data_csv_out.json:20</a></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.user_pubkey_digest</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L170">mod.rs:170</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L337">tcb_claims.md:337</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.version</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>verifier-derived</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L155">mod.rs:155</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L323">tcb_claims.md:323</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.vm_id</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L171">mod.rs:171</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L338">tcb_claims.md:338</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>csv.vm_version</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L172">mod.rs:172</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L339">tcb_claims.md:339</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>report_data</code></td>
+<td><code>cpu</code></td>
+<td>string</td>
+<td>device-signed</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L173">mod.rs:173</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/docs/tcb_claims.md#L17">tcb_claims.md:17</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>runtime_data_claims.&lt;key&gt;</code></td>
+<td><code>cpu</code></td>
+<td>any</td>
+<td>request</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/attestation-service/src/lib.rs#L353">lib.rs:353</a></td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/kbs/docs/attestation_token_verification.md#L137">attestation_token_verification.md:137</a>
+(by reference)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="models-and-variants">Models and variants</h2>
+<table>
+<thead>
+<tr>
+<th>model or variant</th>
+<th>accepted by</th>
+<th>unknown value</th>
+<th>visible to policy</th>
+<th>source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hygon CSV report V1</td>
+<td>explicit (csv-rs enum)</td>
+<td>not in Trustee code</td>
+<td>yes: csv.version = "1"</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L151-L155">mod.rs:151</a></td>
+</tr>
+<tr>
+<td>Hygon CSV report V2</td>
+<td>explicit (csv-rs enum)</td>
+<td>not in Trustee code</td>
+<td>yes: csv.version = "2"; rtmr0..4; build</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L183-L186">mod.rs:183</a></td>
+</tr>
+<tr>
+<td>CSV / CSV3 / ES policy bits</td>
+<td>generic (reported not gated)</td>
+<td>n/a</td>
+<td>yes: csv.policy.csv, csv.policy.csv3, csv.policy.es</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L159-L163">mod.rs:159</a></td>
+</tr>
+<tr>
+<td>Hygon CPU model (any)</td>
+<td>generic: chip identified by serial number only</td>
+<td>cert chain or signature error</td>
+<td>yes: csv.serial_number</td>
+<td><a
+href="https://github.com/confidential-containers/trustee/blob/98e71e7a8c6a2a8f9e8b0c3edd0bf947ecac4990/deps/verifier/src/csv/mod.rs#L47-L48">mod.rs:47</a></td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>
